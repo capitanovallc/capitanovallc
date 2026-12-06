@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Alessandro 👋
 
-<!--
-**capitanovallc/capitanovallc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I run **Capitanova LLC**, a one-person resale business in Miami. I sell toys, collectibles, tools and electronics on eBay, Mercari, Whatnot and locally.
 
-Here are some ideas to get you started:
+## What I'm building
+- 🛒 **[capitanovallc.com](https://capitanovallc.com)**, the Capitanova storefront, built with AI coding tools
+- 📦 **Reseller OS**, my own inventory, pricing and reporting app for multi-marketplace selling
+- 🤖 **A team of 40+ AI agents** that run inventory, pricing, order emails, bookkeeping and listings
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm learning
+- JavaScript, HTML & CSS
+- Automation and AI agents for small business
+
+📍 Miami, FL · 🐦 [@Capitanovallc](https://x.com/Capitanovallc)
